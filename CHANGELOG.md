@@ -11,6 +11,14 @@ include a breaking format change. See
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-11-30
+
+### Changed
+
+- Dependencies: `clap` 4.6.9, `sha2` 0.11.1, `thiserror` 2.0.21, `toml` 1.2.2,
+  `ureq` 3.5.2, and `url` 2.5.9, all patch or minor releases with no change in
+  AVC's behavior.
+
 ## [0.2.1] - 2026-09-26
 
 ### Changed
@@ -329,7 +337,8 @@ Building from source needs Rust 1.88 or newer. A prebuilt binary needs nothing.
 - `avc gc --remote` is accepted but ignored.
 - `avc status` re-hashes every artifact on each run.
 
-[Unreleased]: https://github.com/jvdavim/avc/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/jvdavim/avc/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/jvdavim/avc/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/jvdavim/avc/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jvdavim/avc/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/jvdavim/avc/releases/tag/v0.1.0
