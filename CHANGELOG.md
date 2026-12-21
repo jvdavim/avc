@@ -11,6 +11,16 @@ include a breaking format change. See
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-21
+
+### Changed
+
+- Dependencies: `serde` 1.0.230, `sha2` 0.11.3, and `ureq` 3.6.0. HTTPS
+  connections now use `aws-lc-rs` instead of `ring` for cryptography, which
+  adds post-quantum hybrid key exchange where the server supports it and makes
+  the binary about 2 MiB larger. Which certificates are trusted, and how to
+  configure that, is unchanged.
+
 ## [0.2.3] - 2026-12-06
 
 ### Changed
@@ -344,7 +354,8 @@ Building from source needs Rust 1.88 or newer. A prebuilt binary needs nothing.
 - `avc gc --remote` is accepted but ignored.
 - `avc status` re-hashes every artifact on each run.
 
-[Unreleased]: https://github.com/jvdavim/avc/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/jvdavim/avc/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/jvdavim/avc/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/jvdavim/avc/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/jvdavim/avc/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/jvdavim/avc/compare/v0.2.0...v0.2.1
